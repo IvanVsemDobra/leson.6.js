@@ -14,7 +14,7 @@
       <p>Текст</p>
   </li>
 */
-import { onHeaderFormSubmit,ontaskDelete } from './js/handlers.js'
+import { onHeaderFormSubmit,onTaskDelete } from './js/handlers.js'
 import { refs } from "./js/refs.js";
 refs.headerForm.addEventListener("submit", onHeaderFormSubmit);
-refs.taskList.addEventListener(cancelIdleCallback, ontaskDelete);
+refs.taskList.addEventListener(cancelIdleCallback, onTaskDelete);
